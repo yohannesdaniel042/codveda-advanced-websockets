@@ -1,0 +1,18 @@
+{
+  "name": "task-2-websockets",
+  "version": "1.0.0",
+  "description": "Codveda Advanced Level - Real-Time Chat Application",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "socket.io": "^4.8.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
